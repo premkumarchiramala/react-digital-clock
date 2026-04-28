@@ -1,0 +1,287 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #111;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+  background: #222;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.page {
+  text-align: center;
+  margin-top: 100px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+}
+
+input {
+  padding: 10px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #111;
+  font-family: Arial, sans-serif;
+}
+
+.clock-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.clock-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Clock main circle */
+.clock {
+  width: 280px;
+  height: 280px;
+  border: 8px solid white;
+  border-radius: 50%;
+  position: relative;
+  background: black;
+}
+
+/* Clock numbers */
+.number {
+  position: absolute;
+  top: 47%;
+  left: 47%;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Common hand styles */
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  border-radius: 10px;
+}
+
+/* Hour hand */
+.hour {
+  width: 6px;
+  height: 60px;
+  background: white;
+}
+
+/* Minute hand */
+.minute {
+  width: 4px;
+  height: 90px;
+  background: gray;
+}
+
+/* Second hand */
+.second {
+  width: 2px;
+  height: 110px;
+  background: red;
+}
+
+/* Center point */
+.center-dot {
+  width: 15px;
+  height: 15px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 47%;
+  left: 47%;
+}
+
+/* Digital time */
+.digital-time {
+  color: white;
+  margin-top: 30px;
+  font-size: 28px;
+}
+
+
+
+/* Main container */
+.clock-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+
+  /* move content slightly upward */
+  align-items: flex-start;
+
+  /* control top spacing here */
+  padding-top: 40px;
+}
+
+/* Remove extra margin from digital time */
+.digital-time {
+  color: white;
+  margin-top: 15px;
+  margin-bottom: 0;
+  font-size: 28px;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  font-family: Arial, sans-serif;
+}
+
+.alarm-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.alarm-card {
+  width: 350px;
+  background: #1c1c1c;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0px 10px 30px rgba(255,255,255,0.1);
+  color: white;
+}
+
+.alarm-card h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.time-select {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.time-select select {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+}
+
+.music-section,
+.music-upload {
+  margin-top: 20px;
+}
+
+.music-section select,
+.music-upload input {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.alarm-buttons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.alarm-buttons button {
+  width: 48%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.alarm-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+
+  /* start from top instead of full center */
+  align-items: flex-start;
+
+  /* reduce top spacing */
+  padding-top: 30px;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  font-family: Arial, sans-serif;
+}
+
+.timer-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 30px;
+}
+
+.timer-card {
+  width: 350px;
+  background: #1c1c1c;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0px 10px 30px rgba(255,255,255,0.1);
+  color: white;
+}
+
+.timer-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.timer-inputs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.timer-inputs input {
+  width: 80px;
+  padding: 12px;
+  text-align: center;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+.timer-display {
+  text-align: center;
+  font-size: 40px;
+  margin-top: 30px;
+  font-weight: bold;
+}
+
+.timer-buttons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.timer-buttons button {
+  width: 30%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
